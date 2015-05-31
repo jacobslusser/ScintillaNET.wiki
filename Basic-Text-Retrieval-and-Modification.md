@@ -1,5 +1,3 @@
-# <a name="basic-text"></a>Basic Text Retrieval and Modification
-
 At its most basic level ScintillaNET is a text editor. The following recipes demonstrate basic text I/O.
 
 ## <a name="retrieving-text"></a>Retrieving Text
