@@ -1,5 +1,3 @@
-# Using a Custom SciLexer.dll
-
 *This is an advanced topic.*
 
 On rare occasions you may wish to provide your own build of the SciLexer DLL used by ScintillaNET instead of the one we embed for you. By default ScintillaNET will use the embedded one but you can override the default behavior by calling `SetModulePath` prior to instantiating any Scintilla controls:
