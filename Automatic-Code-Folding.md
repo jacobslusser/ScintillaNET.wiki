@@ -1,5 +1,3 @@
-# Automatic Code Folding
-
 Most of the lexers included with Scintilla also support code folding (sometimes called outlining). Depending on the level of control you want, you can handle that manually, automatically, or anywhere in between. The recipe below shows the basics of how to configure a lexer so it will do automatic code folding:
 
 ```cs
