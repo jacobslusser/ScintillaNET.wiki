@@ -1,6 +1,3 @@
-
-# Automatic Syntax Highlighting
-
 Far and away the most popular use for Scintilla is to display and edit source code. Out-of-the-box, Scintilla comes with syntax highlighting support for over 100 different languages. Chances are that the language you want to edit is already supported.
 
 ## <a name="selecting-lexer"></a>Selecting a Lexer
