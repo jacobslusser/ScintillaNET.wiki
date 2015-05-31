@@ -1,5 +1,3 @@
-# Documents
-
 *This is an advanced topic.*
 
 Scintilla has limited support for document-control separation, allowing more than one Scintilla control to access the same document (e.g. splitter windows), one control to access multiple documents (tabs), or for loading a document outside of a Scintilla control.
