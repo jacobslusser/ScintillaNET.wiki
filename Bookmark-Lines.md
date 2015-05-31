@@ -1,5 +1,3 @@
-# Bookmark Lines
-
 This recipe shows how markers can be used to indicate bookmarked lines and iterate through them. Markers are symbols displayed in the left margins and are typically used for things like showing breakpoints, search results, the current line of execution, or in this case, bookmarks.
 
 In the `Form.Load` event we'll prepare a margin to be used for our bookmarks and we'll configure one of the markers to use the `Bookmark` symbol:
