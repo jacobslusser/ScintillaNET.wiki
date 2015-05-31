@@ -1,5 +1,3 @@
-# Key Bindings
-
 When a new `Scintilla` instance is created, there are a number key bindings set by default. All default bindings can be cleared in one fell swoop using the `ClearCmdKeys` method, or individually using the `ClearCmdKey` method.
 
 To disable the use of `CTRL`+`V` as a shortcut for paste:
