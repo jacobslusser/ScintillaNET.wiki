@@ -1,5 +1,3 @@
-# Zooming
-
 Scintilla can increase or decrease the size of the displayed text by a "zoom factor":
 
 ```cs
