@@ -1,5 +1,3 @@
-# Direct Messages
-
 *This is an advanced topic.*
 
 At its heart Scintilla is a Win32 control. The standard convention for passing messages to any Win32 control is via the Windows [SendMessage](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644950.aspx) function. The same is true of Scintilla. If for any reason you want to bypass the managed wrapper we've created with ScintillaNET you can go directly to the underlying Win32 control via the SendMessage function.
