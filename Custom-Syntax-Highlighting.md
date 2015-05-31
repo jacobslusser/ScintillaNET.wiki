@@ -1,5 +1,3 @@
-# Custom Syntax Highlighting
-
 If you want to do syntax highlighting for a language not already included with Scintilla you can implement your own syntax highlighting logic.
 
 *Before going further I should point out that it's not generally possible to augment an existing, built-in lexer with your own custom styling logic. They are not designed to support that. For the most part you get what you get with the built-in lexers. If you want to deviate from them you'll need to write your own lexer as described below.*
