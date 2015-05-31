@@ -1,5 +1,3 @@
-# Rectangular/Multiple Selections
-
 Scintilla supports the now popular ability of making a "rectangular" selection. A user can do this by holding the `ALT` key when dragging the mouse. This feature is a specialized version of what is more generally known a "multiple selections" in Scintilla. To get the most of our rectangular selections you'll likely want to enable the following features at a minimum:
 
 ```cs
