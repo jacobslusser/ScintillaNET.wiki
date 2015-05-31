@@ -1,5 +1,3 @@
-# Brace Matching
-
 So you wanna highlight matching braces? No problem. But it doesn't come for free. What may be a brace character in one programming language may be an operator in another. Thus, Scintilla provides facilities for you to highlight matching braces but it doesn't do it for you.
 
 Our basic approach will be this: listen to the `UpdateUI` event to know when the caret changes position, determine if the caret is adjacent to a brace character, find the matching brace character using `BraceMatch`, and then highlight those characters with `BraceHighlight`. This may sound like a lot of work but it's actually pretty easy. Let's start by setting the brace styles:
