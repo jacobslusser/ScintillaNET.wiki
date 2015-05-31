@@ -1,5 +1,3 @@
-# Basic Autocompletion
-
 You are responsible for triggering autocompletion, Scintilla won't do it for your. This confuses a lot of developers who believe it should be automatic. But don't worry, it's not difficult.
 
 The easiest way is to monitor the `CharAdded` event--which is triggered each time a character is inserted into the document. Your application logic may then determine if the word being keyed in is a language keyword, an identifier name, or something else, and provide the appropriate list of possible autocompletion words. That's up to you.
