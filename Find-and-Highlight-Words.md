@@ -1,5 +1,3 @@
-# Find and Highlight Words
-
 The following example will find all occurrences of the string specified (case-insensitive) and highlight them with a light-green indicator:
 
 ```cs
