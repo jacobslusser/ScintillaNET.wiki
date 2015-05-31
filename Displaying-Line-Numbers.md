@@ -1,5 +1,3 @@
-# Displaying Line Numbers
-
 Someone new to Scintilla might wonder why displaying line numbers gets its own recipe when one would assume it's as simple as flipping a single Boolean property. Well it's not. The subject of line numbers touches on the much larger subject of margins. In Scintilla there can be up to five margins (0 through 4) on the left edge of the control, of which, line numbers is just one of those. By convention Scintilla sets the `Margin.Type` property of margin 0 to `MarginType.Number`, making it the de facto line number margin. Any margin can display line numbers though if its `Type` property is set to `MarginType.Number`. Scintilla also hides line numbers by default by setting the `Width` of margin 0 to zero. To display the default line number margin, increase its width:
 
 ```cs
