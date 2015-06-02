@@ -47,7 +47,7 @@ private void NewDocument()
 }
 ```
 
-Said another way, calling `AddRefDocument` will increase the current document reference count from 1 to 2. When the `Document` property is set, the current document is unassociated with the control and its cout is decreased from 2 to 1. Had we not prematurely increased the reference count, it would have gone from 1 to 0 and the document would have been deleted and not available for us to select back into the Scintilla control at a later time.
+Said another way, calling `AddRefDocument` will increase the current document reference count from 1 to 2. When the `Document` property is set, the current document is unassociated with the control and its count is decreased from 2 to 1. Had we not prematurely increased the reference count, it would have gone from 1 to 0 and the document would have been deleted and not available for us to select back into the Scintilla control at a later time.
 
 To switch the current document with an existing one (i.e. switch tabs) works almost the same way. We first increase the current document reference count from 1 to 2 so that when its unassociated with the Scintilla control it would drop from 2 to 1 and not be deleted. When the next (existing) document is selected into the Scintilla control its count will increase from 1 to 2, so we call `ReleaseDocument` after making the association to drop it back to 1 and make Scintilla the sole owner:
 
