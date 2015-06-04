@@ -4,7 +4,12 @@ Scintilla has been in continuous development since 1999. Crazy right? As a resul
 
 It serves as the code editor for many popular text editors and IDE's. Don't assume, however, that you're going to get an IDE for free when you use ScintillaNET. With it you can build one, but you'll need to couple its magic with some of your own.
 
-The recipes you'll find in our Wiki are designed to help you do just that. They answer common questions and try to anticipate problems you might have as you build your dream editor.
+The recipes you'll find in our Wiki are designed to help you do just that. They answer common questions and try to anticipate problems you might have as you build your dream editor. To get started quickly we recommend beginning with these:
+
+- [[Basic Text Retrieval and Modification]]
+- [[Automatic Syntax Highlighting]]
+- [[Displaying Line Numbers]]
+- [[Updating Dependent Controls]]
 
 If you still have a question after going through the Wiki you're welcome to create an [Issue](https://github.com/jacobslusser/ScintillaNET/issues) and use the `Question` label.
 
