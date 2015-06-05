@@ -43,3 +43,5 @@ The markers designated for folding are indexes 25 through 31 and equivalent cons
 To customize our markers' appearance we use a short loop to change the default background and foreground colors. We then use the `Marker.Folder*` constants to set an appropriate symbol for each marker.
 
 Finally, we enable automatic code folding with the `AutomaticFold` property. Had we not used automatic folding we would need to handle margin click events and use the folding API to toggle visibility of lines. 
+
+*NOTE: Our Wiki includes a number of [[User-Submitted Recipes]] that illustrate code folding in combination with other language features.*
