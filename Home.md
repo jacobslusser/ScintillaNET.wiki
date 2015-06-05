@@ -11,6 +11,9 @@ The recipes you'll find in our Wiki are designed to help you do just that. They 
 - [[Displaying Line Numbers]]
 - [[Updating Dependent Controls]]
 
-If you still have a question after going through the Wiki you're welcome to create an [Issue](https://github.com/jacobslusser/ScintillaNET/issues) and use the `Question` label.
+If you still have questions after going through our official cookbook, try some of these user-submitted recipes:
+- [[User Submitted Recipes]]
+
+Still have questions? Create an [Issue](https://github.com/jacobslusser/ScintillaNET/issues) and use the `Question` label.
 
 Happy coding!
