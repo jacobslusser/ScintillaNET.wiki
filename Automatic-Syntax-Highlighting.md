@@ -91,6 +91,8 @@ scintilla.SetKeywords(1, "bool byte char class const decimal double enum float i
 
 *NOTE: Keywords in a keyword set can be separated by any combination of whitespace (space, tab, '\r', '\n') characters.*
 
+Wondering where I got the list of keywords above? I typically pull them from the [SciTE](http://www.scintilla.org/SciTE.html) project `.properties` files -- a companion to Scintilla. The same could be done looking at the [Notepad++](https://notepad-plus-plus.org/) `langs.model.xml` file or any number of other text editors if you wanted to avoid going through the documentation for a language.
+
 ## <a name="syntax-highlighting-recipe"></a>Complete Recipe
 
 The complete recipe below will give you C# syntax highlighting using colors roughly equivalent to the Visual Studio defaults.
