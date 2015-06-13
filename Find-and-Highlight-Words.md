@@ -13,6 +13,7 @@ private void HighlightWord(string text)
 
     // Update indicator appearance
     scintilla.Indicators[NUM].Style = IndicatorStyle.StraightBox;
+    scintilla.Indicators[NUM].Under = true;
     scintilla.Indicators[NUM].ForeColor = Color.Green;
     scintilla.Indicators[NUM].OutlineAlpha = 50;
     scintilla.Indicators[NUM].Alpha = 30;
