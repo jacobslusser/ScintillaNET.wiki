@@ -30,7 +30,7 @@ When you type some text in the editor and enter the dot (".") character, the aut
 
 ![ScintillaNET extenders](http://snag.gy/6hEYb.jpg)
 
-After a member name is typed, entering any character after it will show the corresponding tooltip:
+After a member name is correctly typed, the corresponding tooltip will be shown:
 
 ![ScintillaNET extenders](http://snag.gy/Ib5OH.jpg)
 
