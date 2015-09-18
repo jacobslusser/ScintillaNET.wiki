@@ -10,6 +10,8 @@ The extender has a procedure to set the editor style to Python language with a f
 
 ## Basic Usage
 
+The first thing you'll need to do is to change the keywords and type descriptors to match the ones for your project. You must update the keyword and typename parsers in the `ShowAutoComplete()` and `ShowToolTip()` procedures. If you're going to use the `SetEditorStyle()` procedure, you'll also need to update the keywords on it.
+
 Create a private instance of Jolt's XML reader and initialize it before passing it to the extender functions. A good place to initialize it is during the Form's Load event.
 
 `Private reader As Jolt.XmlDocCommentReader`
