@@ -1,4 +1,4 @@
-## Introduction
+### Introduction
 
 **ScintillaNET** can be extended to display intellisense-like information when used in the context of a scripting tool. By using Reflection techniques and the [**Jolt.NET** library](http://jolt.codeplex.com/), which has a class that reads documentation from assembly-generated XML files, we can display information about object members in the editor.
 
@@ -8,7 +8,7 @@ The new funcionality was implemented as a set of extenders in VB.NET. This enabl
 
 The extender has a procedure to set the editor style to Python language with a few modifications. You can use the extender code in your project very easily, changing the keywords and type descriptors to suit your needs.
 
-## Basic Usage
+### Basic Usage
 
 The first thing you'll need to do is to change the keywords and type descriptors to match the ones in your project/application. You must update the keyword and typename parsers in the `ShowAutoComplete()` and `ShowToolTip()` procedures. If you're going to use the `SetEditorStyle()` procedure, you'll also need to update the keywords on it.
 
@@ -34,6 +34,6 @@ After a member name is typed, entering any character after it will show the corr
 
 ![ScintillaNET extenders](http://snag.gy/Ib5OH.jpg)
 
-## Get the code
+### Get the code
 
 View the extender code in VB.NET at [https://github.com/DanWBR/dwsim3/blob/master/DWSIM/Objects/Classes/Shared/ScintillaExtender.vb](https://github.com/DanWBR/dwsim3/blob/master/DWSIM/Objects/Classes/Shared/ScintillaExtender.vb) 
