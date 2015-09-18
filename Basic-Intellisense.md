@@ -37,3 +37,5 @@ After a member name is correctly typed, the corresponding tooltip will be shown:
 ### Get the code
 
 View the extender code in VB.NET at [https://github.com/DanWBR/dwsim3/blob/master/DWSIM/Objects/Classes/Shared/ScintillaExtender.vb](https://github.com/DanWBR/dwsim3/blob/master/DWSIM/Objects/Classes/Shared/ScintillaExtender.vb) 
+
+To convert the code in the above link to C#, use Telerik's [online code converter](http://converter.telerik.com/).
