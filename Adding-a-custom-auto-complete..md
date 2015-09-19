@@ -6,6 +6,7 @@ So, I will be explaining here on how to add the [AutoCompleteMenu](http://www.co
 For people who don't know it, Here is some images explaining its abilities: 
 
 **NOTE: I know the images are for regular TextBoxes but don't worry, It'll work just exactly for Scintilla.**
+
 ![FirstImage](http://www.codeproject.com/KB/menus/365974/AutocompleteMenu.png)
 ![SecondImage](http://www.codeproject.com/KB/menus/365974/am.gif)
 ![ThridImage](http://www.codeproject.com/KB/menus/365974/multicolumn.png)
