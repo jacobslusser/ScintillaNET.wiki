@@ -86,10 +86,10 @@ internal class EmailSnippet : AutocompleteItem
 ```
 
 #####Method 4: (Dynamic)
-This is VERY useful when the list shouldn't the same each time.
-For example, if you parse the code.. And the auto-complete is showed deepening on that. 
+This is VERY useful when the list shouldn't be the same each time.
+For example, if you parse the code.. And the auto-complete is showed depending on that. 
 
-Simply, You create a `DynamicCollection` class and then use that in the function `SetAutocompleteItems`.
+Simply, You create a class that implements `IEnumerable<AutocompleteItem>` and then use that in the function `SetAutocompleteItems` ONCE.
 For example: 
 ```c#
 internal class DynamicCollection : IEnumerable<AutocompleteItem>
