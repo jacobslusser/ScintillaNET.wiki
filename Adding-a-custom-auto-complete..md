@@ -9,7 +9,6 @@ For people who don't know it, Here is some images explaining its abilities:
 ![FirstImage](http://www.codeproject.com/KB/menus/365974/AutocompleteMenu.png)
 ![SecondImage](http://www.codeproject.com/KB/menus/365974/am.gif)
 ![ThridImage](http://www.codeproject.com/KB/menus/365974/multicolumn.png)
-![FourthImage](http://www.codeproject.com/KB/menus/365974/customListView.png)
 
 ##Adding the library to your project.
 ######Downloading: 
