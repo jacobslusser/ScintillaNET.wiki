@@ -1,5 +1,7 @@
 Far and away the most popular use for Scintilla is to display and edit source code. Out-of-the-box, Scintilla comes with syntax highlighting support for over 100 different languages. Chances are that the language you want to edit is already supported.
 
+*NOTE: At tool has been created by user @uf6429 to aid in the creation of some of the syntax highlighting code presented below. You can find the "ScintillaNET Kitchen" at https://github.com/uuf6429/ScintillaNET-Kitchen.*
+
 ## <a name="selecting-lexer"></a>Selecting a Lexer
 
 A language processor is referred to as a 'lexer' in Scintilla. Without going too much into parser theory, it's important to know that a lexer performs [lexical analysis](http://en.wikipedia.org/wiki/Lexical_analysis) of a language, not [syntatic analysis (parsing)](http://en.wikipedia.org/wiki/Parsing). In short, this means that the language support provided by Scintilla is enough to break the text into tokens and provide syntax highlighting, but not interpret what those tokens mean or whether they form an actual program. The distinction is important because developers using Scintilla often want to know how they can highlight incorrect code. Scintilla doesn't do that. If you want more than basic syntax highlighting, you'll need to couple Scintilla with a parser or even a background compiler.
