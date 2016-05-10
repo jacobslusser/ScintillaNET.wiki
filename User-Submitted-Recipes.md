@@ -3,6 +3,8 @@ Perhaps our comprehensive Wiki didn't cover everything and you still have questi
 - [Python Language Configuration](https://gist.github.com/jacobslusser/29c10e73a8d4baf3745a) by @jacobslusser
 - [XML Language Configuration](https://gist.github.com/anonymous/63036aa8c1cefcfcb013) by @mroshaw
 - [Visual Basic.Net Dark and Light](https://gist.github.com/ElektroStudios/083586c66afeeb90ddf4) by @ElektroStudios
+- [FindReplaceDialog for ScintillaNET](https://github.com/Stumpii/ScintillaNET-FindReplaceDialog) by @Stumpii
+- [ExtremeStudio - A Project Using ScintillaNET](https://github.com/JohnyMac/ExtremeStudio) by @JohnyMac
 
 If you would like to submit a recipe, create a [Gist](https://gist.github.com/) and email the details to: jslusser [dot] mobile [at] gmail [dot] com. A good recipe should be well commented and attempt to address a specific issue or demonstrate a specific technique.
 
