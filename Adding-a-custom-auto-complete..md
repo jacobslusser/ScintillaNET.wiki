@@ -14,14 +14,10 @@ For people who don't know it, Here is some images explaining its abilities:
 ##Adding the library to your project.
 ######Downloading: 
 To save your time, I have created my own repository in GitHub with the wrapper already made for you :)
-You can download the compiled library straight away from here: [Click Me](https://github.com/JohnyMac/AutoCompleteMenu-ScintillaNET/releases/tag/v1.0.0)
+You can download the compiled library from NuGet here: https://www.nuget.org/packages/AutoCompleteMenu-ScintillaNET
+Package Name: `AutoCompleteMenu-ScintillaNET`
 
 And if you want to browse the code, The repository is here: https://github.com/JohnyMac/AutoCompleteMenu-ScintillaNET
-
-######Adding it to your project
-First, MAKE SURE you have ScintillaNET already referenced in your project.
-Then reference the autocomplete library and add it to your toolbox.
-Next, Drop the new control into your form.
 
 ######Binding it to ScintillaNET
 Next, We want to make it work with Scintilla.
