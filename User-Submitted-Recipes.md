@@ -2,6 +2,7 @@ Perhaps our comprehensive Wiki didn't cover everything and you still have questi
 
 - [Python Language Configuration](https://gist.github.com/jacobslusser/29c10e73a8d4baf3745a) by @jacobslusser
 - [XML Language Configuration](https://gist.github.com/anonymous/63036aa8c1cefcfcb013) by @mroshaw
+- [MSSQL Language Configuration](https://gist.github.com/jcouture100/f5d58df816445a1d74df10883618eab4) by @jcouture100
 - [Visual Basic.Net Dark and Light](https://gist.github.com/ElektroStudios/083586c66afeeb90ddf4) by @ElektroStudios
 - [FindReplaceDialog for ScintillaNET](https://github.com/Stumpii/ScintillaNET-FindReplaceDialog) by @Stumpii
 - [ExtremeStudio - A Project Using ScintillaNET](https://github.com/JohnyMac/ExtremeStudio) by @JohnyMac
