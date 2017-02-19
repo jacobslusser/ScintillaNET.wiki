@@ -6,6 +6,8 @@ Perhaps our comprehensive Wiki didn't cover everything and you still have questi
 - [Visual Basic.Net Dark and Light](https://gist.github.com/ElektroStudios/083586c66afeeb90ddf4) by @ElektroStudios
 - [FindReplaceDialog for ScintillaNET](https://github.com/Stumpii/ScintillaNET-FindReplaceDialog) by @Stumpii
 - [ExtremeStudio - A Project Using ScintillaNET](https://github.com/JohnyMac/ExtremeStudio) by @JohnyMac
+- [ScintillaNET.Demo - A Demonstration Program](https://github.com/hgupta9/ScintillaNET.Demo) by @hgupta9
+- [ScintillaNET-Kitchen - A Visual Experimentation Tool](https://github.com/uuf6429/ScintillaNET-Kitchen) by @uuf6429
 
 If you would like to submit a recipe, create a [Gist](https://gist.github.com/) and email the details to: jslusser [dot] mobile [at] gmail [dot] com. A good recipe should be well commented and attempt to address a specific issue or demonstrate a specific technique.
 
