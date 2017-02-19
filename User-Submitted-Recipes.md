@@ -9,6 +9,7 @@ Perhaps our comprehensive Wiki didn't cover everything and you still have questi
 - [Computator.NET - A Project Using ScintillaNET](https://github.com/PawelTroka/Computator.NET) by @PawelTroka
 - [ScintillaNET.Demo - A Demonstration Program](https://github.com/hgupta9/ScintillaNET.Demo) by @hgupta9
 - [ScintillaNET-Kitchen - A Visual Experimentation Tool](https://github.com/uuf6429/ScintillaNET-Kitchen) by @uuf6429
+- [SintillaNetPrinting - Print and Preview Support for ScintillaNET](https://github.com/poloab/SintillaNetPrinting) by @poloab
 
 If you would like to submit a recipe, create a [Gist](https://gist.github.com/) and email the details to: jslusser [dot] mobile [at] gmail [dot] com. A good recipe should be well commented and attempt to address a specific issue or demonstrate a specific technique.
 
