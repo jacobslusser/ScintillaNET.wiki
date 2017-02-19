@@ -6,6 +6,7 @@ Perhaps our comprehensive Wiki didn't cover everything and you still have questi
 - [Visual Basic.Net Dark and Light](https://gist.github.com/ElektroStudios/083586c66afeeb90ddf4) by @ElektroStudios
 - [FindReplaceDialog for ScintillaNET](https://github.com/Stumpii/ScintillaNET-FindReplaceDialog) by @Stumpii
 - [ExtremeStudio - A Project Using ScintillaNET](https://github.com/JohnyMac/ExtremeStudio) by @JohnyMac
+- [Computator.NET - A Project Using ScintillaNET](https://github.com/PawelTroka/Computator.NET) by @PawelTroka
 - [ScintillaNET.Demo - A Demonstration Program](https://github.com/hgupta9/ScintillaNET.Demo) by @hgupta9
 - [ScintillaNET-Kitchen - A Visual Experimentation Tool](https://github.com/uuf6429/ScintillaNET-Kitchen) by @uuf6429
 
