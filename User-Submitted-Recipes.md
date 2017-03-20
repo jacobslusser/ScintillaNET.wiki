@@ -1,5 +1,6 @@
 Perhaps our comprehensive Wiki didn't cover everything and you still have questions; or you would rather just copy-and-paste some ready code. Try some of the user-submitted recipes below (they're delicious):
 
+- [Lua Language Configuration](https://gist.github.com/jacobslusser/91a3a00ec8eb52ea238ee7c18c8cdf99) by @jacobslusser
 - [Python Language Configuration](https://gist.github.com/jacobslusser/29c10e73a8d4baf3745a) by @jacobslusser
 - [XML Language Configuration](https://gist.github.com/anonymous/63036aa8c1cefcfcb013) by @mroshaw
 - [MSSQL Language Configuration](https://gist.github.com/jcouture100/f5d58df816445a1d74df10883618eab4) by @jcouture100
