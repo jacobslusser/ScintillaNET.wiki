@@ -1,6 +1,6 @@
-This page will demonstrate the implementation of how to autocomplete `() {} [] '' ""`. It is easily achievable using the `CharAdded` event, which is triggered whenever a character is inserted.
+This page will demonstrate the implementation of how to autocomplete `() {} [] '' ""`. It is certainly easily achievable using the `CharAdded` event, which is triggered whenever a character is inserted.
 
-The simplest and most basic way of doing it:
+The simplest form of doing it:
 ```c#
 private void scintilla_CharAdded(object sender, CharAddedEventArgs e)
 {
@@ -25,7 +25,7 @@ private void scintilla_CharAdded(object sender, CharAddedEventArgs e)
 }
 ```
 
-That is basically it. As simple as it gets. However, the code above is perhaps great only if you do not intend to autocomplete `'' and ""`. The reason is that `'' and ""` will embarrassingly always autocomplete no matter where they are inserted. For example, let say you are going to write "you're" while have `''` autocompletion enabled. Your output will be "you''re". Oops! You sure don't want that, do you? This is why the code above needs to be developed further to become smarter.
+That is basically it. As simple as it gets. However, the code above is perhaps great only if you do not intend to autocomplete `'' and ""`. The reason is that `'' and ""` will embarrassingly always autocomplete no matter where they are inserted. For example, let say you are going to write "you're" while having autocompletion for `''`. Your output will be "you''re". Oops! You sure don't want that, do you? This is why the code above needs to be further developed to become smarter and more efficient.
 
 Let's start with the variables we're going to declare:
 ```c#
@@ -71,7 +71,7 @@ var isSpaceEnclosed = (charPrev == '(' && isCharNextBlank) || (isCharPrevBlank &
                       (charPrev == '[' && isCharNextBlank) || (isCharPrevBlank && charNext == ']');
 ```
 ```c#
-// bool; combination of all of the variables above
+// bool; combination of all of the flags above
 var isCharOrString  = (isCharPrevBlank && isCharNextBlank) || isEnclosed || isSpaceEnclosed;
 ```
 
@@ -140,13 +140,13 @@ private void InsertMatchedChars(CharAddedEventArgs e)
     switch (e.Char)
     {
         case '(':
-            scintilla.InsertText(scintilla.CurrentPosition, ")");
+            scintilla.InsertText(caretPos, ")");
             break;
         case '{':
-            scintilla.InsertText(scintilla.CurrentPosition, "}");
+            scintilla.InsertText(caretPos, "}");
             break;
         case '[':
-            scintilla.InsertText(scintilla.CurrentPosition, "]");
+            scintilla.InsertText(caretPos, "]");
             break;
         case '"':
             // 0x22 = "
@@ -158,7 +158,7 @@ private void InsertMatchedChars(CharAddedEventArgs e)
             }
 
             if (isCharOrString)
-                scintilla.InsertText(scintilla.CurrentPosition, "\"");
+                scintilla.InsertText(caretPos, "\"");
             break;
         case '\'':
             // 0x27 = '
@@ -170,7 +170,7 @@ private void InsertMatchedChars(CharAddedEventArgs e)
             }
 
             if (isCharOrString)
-                scintilla.InsertText(scintilla.CurrentPosition, "'");
+                scintilla.InsertText(caretPos, "'");
             break;
     }
 }
