@@ -71,7 +71,7 @@ var isSpaceEnclosed = (charPrev == '(' && isCharNextBlank) || (isCharPrevBlank &
                       (charPrev == '[' && isCharNextBlank) || (isCharPrevBlank && charNext == ']');
 ```
 ```c#
-// bool; Combination of all of the variables above
+// bool; combination of all of the variables above
 var isCharOrString  = (isCharPrevBlank && isCharNextBlank) || isEnclosed || isSpaceEnclosed;
 ```
 
@@ -120,8 +120,7 @@ private void InsertMatchedChars(CharAddedEventArgs e)
     var charNext = scintilla.GetCharAt(caretPos);
 
     var isCharPrevBlank = charPrev == ' '  || charPrev == '\t' ||
-                          charPrev == '\n' || charPrev == '\r' ||
-                          charPrev == '\0';
+                          charPrev == '\n' || charPrev == '\r';
 
     var isCharNextBlank = charNext == ' '  || charNext == '\t' ||
                           charNext == '\n' || charNext == '\r' ||
@@ -150,6 +149,7 @@ private void InsertMatchedChars(CharAddedEventArgs e)
             scintilla.InsertText(scintilla.CurrentPosition, "]");
             break;
         case '"':
+            // 0x22 = "
             if (charPrev == 0x22 && charNext == 0x22)
             {
                 scintilla.DeleteRange(caretPos, 1);
@@ -161,6 +161,7 @@ private void InsertMatchedChars(CharAddedEventArgs e)
                 scintilla.InsertText(scintilla.CurrentPosition, "\"");
             break;
         case '\'':
+            // 0x27 = '
             if (charPrev == 0x27 && charNext == 0x27)
             {
                 scintilla.DeleteRange(caretPos, 1);
@@ -181,4 +182,4 @@ private void scintilla_CharAdded(object sender, CharAddedEventArgs e)
 }
 ```
 
-That all, folks! `'' and ""` are now much smarter.
+That all, folks! `'' and ""` are now much smarter and will not trigger between text.
