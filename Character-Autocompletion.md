@@ -1,6 +1,6 @@
-This page will demonstrate the implementation of how to autocomplete `() {} [] '' ""`. It is certainly easily achievable using the `CharAdded` event, which is triggered whenever a character is inserted.
+This topic demonstrates the autocompletion of `() {} [] '' ""`. It is certainly easily achievable by using the `CharAdded` event, which is triggered when a character is inserted.
 
-The simplest form of doing it:
+### Implementation
 ```c#
 private void scintilla_CharAdded(object sender, CharAddedEventArgs e)
 {
@@ -25,9 +25,10 @@ private void scintilla_CharAdded(object sender, CharAddedEventArgs e)
 }
 ```
 
-That is basically it. As simple as it gets. However, the code above is perhaps great only if you do not intend to autocomplete `'' and ""`. The reason is that `'' and ""` will embarrassingly always autocomplete no matter where they are inserted. For example, let say you are going to write "you're" while having autocompletion for `''`. Your output will be "you''re". Oops! You sure don't want that, do you? This is why the code above needs to be further developed to become smarter and more efficient.
+That is basically it. As simple as it gets. However, the code above is perhaps great only if you do not intend to autocomplete `'' and ""`. The reason is that `'' and ""` will embarrassingly always autocomplete no matter where they are inserted. For example, let say you are going to write "you're" while having autocompletion for `''`. Your output will be "you''re". Oops! You sure don't want that, do you?
 
-Let's start with the variables we're going to declare:
+### Workaround
+The code above needs to be further developed to become smarter and more efficient. Let's start with the variables we're going to declare:
 ```c#
 // int; the current position of caret
 var caretPos = scintilla.CurrentPosition;
@@ -108,7 +109,8 @@ switch (e.Char)
 }
 ```
 
-Finally, let's put all of the above in a method to keep the `CharAdded` event clean and tidy.
+### Finishing Touch
+Let's put all of the above in one method to keep the `CharAdded` event clean and tidy.
 ```c#
 private void InsertMatchedChars(CharAddedEventArgs e)
 {
@@ -129,7 +131,6 @@ private void InsertMatchedChars(CharAddedEventArgs e)
     var isEnclosed      = (charPrev == '(' && charNext == ')') ||
                           (charPrev == '{' && charNext == '}') ||
                           (charPrev == '[' && charNext == ']');
-
 
     var isSpaceEnclosed = (charPrev == '(' && isCharNextBlank) || (isCharPrevBlank && charNext == ')') ||
                           (charPrev == '{' && isCharNextBlank) || (isCharPrevBlank && charNext == '}') ||
