@@ -1,5 +1,7 @@
 This topic demonstrates the autocompletion of `() {} [] '' ""`. It is certainly easily achievable by using the `CharAdded` event, which is triggered when a character is inserted.
 
+You can skip to [Finishing Touch](https://github.com/jacobslusser/ScintillaNET/wiki/Character-Autocompletion#finishing-touch) for full code.
+
 ### Implementation
 ```c#
 private void scintilla_CharAdded(object sender, CharAddedEventArgs e)
@@ -138,15 +140,20 @@ private void InsertMatchedChars(CharAddedEventArgs e)
 
     var isCharOrString  = (isCharPrevBlank && isCharNextBlank) || isEnclosed || isSpaceEnclosed;
 
+    var charNextIsCharOrString = charNext == '"' || charNext == '\'';
+
     switch (e.Char)
     {
         case '(':
+            if (charNextIsCharOrString) return;
             scintilla.InsertText(caretPos, ")");
             break;
         case '{':
+            if (charNextIsCharOrString) return;
             scintilla.InsertText(caretPos, "}");
             break;
         case '[':
+            if (charNextIsCharOrString) return;
             scintilla.InsertText(caretPos, "]");
             break;
         case '"':
