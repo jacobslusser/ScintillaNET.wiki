@@ -1,4 +1,4 @@
-##What is this for ?
+## What is this for ?
 Basically, A lot of people already know that Scintilla's auto-complete is pretty basic and simply just lacking a lot of features.
 
 So, I will be explaining here on how to add the [AutoCompleteMenu](http://www.codeproject.com/Articles/365974/Autocomplete-Menu) to ScintillaNET.
@@ -11,30 +11,30 @@ For people who don't know it, Here is some images explaining its abilities:
 ![SecondImage](http://www.codeproject.com/KB/menus/365974/am.gif)
 ![ThridImage](http://www.codeproject.com/KB/menus/365974/multicolumn.png)
 
-##Adding the library to your project.
-######Downloading: 
+## Adding the library to your project.
+###### Downloading: 
 To save your time, I have created my own repository in GitHub with the wrapper already made for you :)
 You can download the compiled library from NuGet here: https://www.nuget.org/packages/AutoCompleteMenu-ScintillaNET
 Package Name: `AutoCompleteMenu-ScintillaNET`
 
 And if you want to browse the code, The repository is here: https://github.com/JohnyMac/AutoCompleteMenu-ScintillaNET
 
-######Binding it to ScintillaNET
+###### Binding it to ScintillaNET
 Next, We want to make it work with Scintilla.
 Simply, Go to your form load event or wherever you want and add this: `AutoCompleteMenu.TargetControlWrapper = New ScintillaWrapper(scintilla1);`
 
 Then the wrapper will do all the rest... All you've to do now is to just add the keywords.
 
-##Adding keywords: 
+## Adding keywords: 
 There is several methods for doing so..
 It depends on what you need it for.
 
-#####Method 1: (Static)
+##### Method 1: (Static)
 This is useful if the keywords are basically static and not added on run-time.
 
 To do this, Simply edit the property `Items` found in the AutoCompleteMenu.
 
-#####Method 2: (Static but on runtime)
+##### Method 2: (Static but on runtime)
 If you wanna change the keywords on run-time.. You can use this.
 However, Don't use this if the keywords are dynamic.. Only use it for static because there is a better way.
 
@@ -54,7 +54,7 @@ private void BuildAutocompleteMenu()
 }
 ``` 
 
-#####Method 3: (Static but object oriented)
+##### Method 3: (Static but object oriented)
 If you want to basically just store objects instead of strings.
 *For example if you want to store the ToolTip info alongside with the items.*
 
@@ -81,7 +81,7 @@ internal class EmailSnippet : AutocompleteItem
 }
 ```
 
-#####Method 4: (Dynamic)
+##### Method 4: (Dynamic)
 This is VERY useful when the list shouldn't be the same each time.
 For example, if you parse the code.. And the auto-complete is showed depending on that. 
 
@@ -112,7 +112,7 @@ autocompleteMenu1.SetAutocompleteItems(new DynamicCollection(tb));
 ```
 Here you don't do `SetAutocompleteItems` each time you parse the code BUT simply modify the collection and it will do the rest.
 
-##Credits and Sources.
+## Credits and Sources.
 First of all, great thanks to **Pavel Torgashov** who created this library.
 
 The original post and the source of everything: http://www.codeproject.com/Articles/365974/Autocomplete-Menu
