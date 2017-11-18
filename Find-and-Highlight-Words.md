@@ -3,6 +3,9 @@ The following example will find all occurrences of the string specified (case-in
 ```cs
 private void HighlightWord(string text)
 {
+    if (string.IsNullOrEmpty(text))
+        return;
+
     // Indicators 0-7 could be in use by a lexer
     // so we'll use indicator 8 to highlight words.
     const int NUM = 8;
