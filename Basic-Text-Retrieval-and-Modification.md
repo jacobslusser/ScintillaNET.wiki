@@ -7,9 +7,17 @@ The `Text` property is the obvious choice if you want to get a string that repre
 Instead, it's usually best to identify the range of text you're interested in (through search, selection, or some other means) and use the `GetTextRange` method to copy only what you need into a string:
 
 ```cs
+// Get the whole document
+var wholeDoc = scintilla.Text;
+
 // Get the first 256 characters of the document
 var text = scintilla.GetTextRange(0, Math.Min(256, scintilla.TextLength));
 Console.WriteLine(text);
+
+// Sometimes it's nice to read the lines of a file to an array/list for processing
+var myListOfItems = new List<string>();
+foreach (var item in scintilla.Lines)
+   myListOfItems.Add(item.Text);
 ```
 
 ## <a name="insert-append-delete"></a>Insert, Append, and Delete
