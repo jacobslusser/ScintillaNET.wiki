@@ -20,7 +20,7 @@ private void MainForm_Load(object sender, EventArgs e)
     marker.SetBackColor(Color.DeepSkyBlue);
     marker.SetForeColor(Color.Black);
 
-    scintilla.MarginClick += Scintilla1_MarginClick;
+    scintilla.MarginClick += Scintilla_MarginClick;
 }
 ```
 
