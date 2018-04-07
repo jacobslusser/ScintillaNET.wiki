@@ -19,6 +19,8 @@ private void MainForm_Load(object sender, EventArgs e)
     marker.Symbol = MarkerSymbol.Bookmark;
     marker.SetBackColor(Color.DeepSkyBlue);
     marker.SetForeColor(Color.Black);
+
+    scintilla.MarginClick += Scintilla1_MarginClick;
 }
 ```
 
