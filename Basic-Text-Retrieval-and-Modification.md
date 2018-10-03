@@ -34,9 +34,9 @@ scintilla.DeleteRange(0, 5); // 'Hello World' -> ' World'
 scintilla.InsertText(0, "Goodbye"); // ' World' -> 'Goodbye World'
 
 // Remove line from Scintilla
-//scintilla.TargetStart = scintilla.Lines[0].Position;
-//scintilla.TargetEnd = scintilla.Lines[0].EndPosition;
-//scintilla.ReplaceTarget(string.Empty);
+scintilla.TargetStart = scintilla.Lines[0].Position;
+scintilla.TargetEnd = scintilla.Lines[0].EndPosition;
+scintilla.ReplaceTarget(string.Empty);
 ```
 
 *NOTE: It may help to think of a Scintilla control as a `StringBuilder`.*
