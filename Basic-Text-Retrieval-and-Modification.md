@@ -18,6 +18,9 @@ Console.WriteLine(text);
 var myListOfItems = new List<string>();
 foreach (var item in scintilla.Lines)
    myListOfItems.Add(item.Text);
+
+// or...
+List<string> myListOfItems = scintilla.Lines.Select(x => x.Text).ToList();
 ```
 
 ## <a name="insert-append-delete"></a>Insert, Append, and Delete
