@@ -6,7 +6,7 @@ Perhaps our comprehensive Wiki didn't cover everything and you still have questi
 - [MSSQL Language Configuration](https://gist.github.com/jcouture100/f5d58df816445a1d74df10883618eab4) by @jcouture100
 - [Visual Basic.Net Dark and Light](https://gist.github.com/ElektroStudios/083586c66afeeb90ddf4) by @ElektroStudios
 - [FindReplaceDialog for ScintillaNET](https://github.com/Stumpii/ScintillaNET-FindReplaceDialog) by @Stumpii
-- [ExtremeStudio - A Project Using ScintillaNET](https://github.com/JohnyMac/ExtremeStudio) by @JohnyMac
+- [ExtremeStudio - A Project Using ScintillaNET](https://github.com/Ahmad45123/ExtremeStudio) by @Ahmad45123
 - [Computator.NET - A Project Using ScintillaNET](https://github.com/PawelTroka/Computator.NET) by @PawelTroka
 - [ScintillaNET.Demo - A Demonstration Program](https://github.com/hgupta9/ScintillaNET.Demo) by @hgupta9
 - [ScintillaNET-Kitchen - A Visual Experimentation Tool](https://github.com/uuf6429/ScintillaNET-Kitchen) by @uuf6429
