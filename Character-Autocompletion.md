@@ -191,3 +191,6 @@ private void scintilla_CharAdded(object sender, CharAddedEventArgs e)
 ```
 
 That all, folks! `'' and ""` are now much smarter and will not trigger between text.
+
+### Visual Basic version of C# code above
+
