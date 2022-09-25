@@ -194,3 +194,73 @@ That all, folks! `'' and ""` are now much smarter and will not trigger between t
 
 ### Visual Basic version of C# code above
 
+Note: The Scintilla control is called `txtScript`.
+```
+    Private Sub InsertMatchedChars(charNew As Char)
+        Dim caretPos As Integer = txtScript.CurrentPosition
+        Dim docStart As Boolean = caretPos = 1
+        Dim docEnd As Boolean = caretPos = txtScript.Text.Length
+
+        Dim charPrev As Char = If(docStart, ChrW(txtScript.GetCharAt(caretPos)), ChrW(txtScript.GetCharAt(caretPos - 2)))
+        Dim charNext As Char = ChrW(txtScript.GetCharAt(caretPos))
+
+        Dim isCharPrevBlank As Boolean = charPrev = " " OrElse charPrev = "\t" OrElse
+                          charPrev = "\n" OrElse charPrev = "\r"
+
+        Dim isCharNextBlank As Boolean = charNext = " " OrElse charNext = "\t" OrElse
+                          charNext = "\n" OrElse charNext = "\r" OrElse
+                          docEnd
+
+        Dim isEnclosed As Boolean = (charPrev = "(" AndAlso charNext = ")") OrElse
+                          (charPrev = "{" AndAlso charNext = "}") OrElse
+                          (charPrev = "[" AndAlso charNext = "]")
+
+        Dim isSpaceEnclosed As Boolean = (charPrev = "(" AndAlso isCharNextBlank) OrElse (isCharPrevBlank AndAlso charNext = ")") OrElse
+                          (charPrev = "{" AndAlso isCharNextBlank) OrElse (isCharPrevBlank AndAlso charNext = "}") OrElse
+                          (charPrev = "[" AndAlso isCharNextBlank) OrElse (isCharPrevBlank AndAlso charNext = "]")
+
+        Dim isCharOrString As Boolean = (isCharPrevBlank AndAlso isCharNextBlank) OrElse isEnclosed OrElse isSpaceEnclosed
+
+        Dim charNextIsCharOrString As Boolean = charNext = """" OrElse charNext = "'"
+
+        Select Case charNew
+            Case "("
+                If charNextIsCharOrString Then
+                    Exit Sub
+                End If
+                txtScript.InsertText(caretPos, ")")
+            Case "{"
+                If charNextIsCharOrString Then
+                    Exit Sub
+                End If
+                txtScript.InsertText(caretPos, "}")
+            Case "["
+                If charNextIsCharOrString Then
+                    Exit Sub
+                End If
+                txtScript.InsertText(caretPos, "]")
+            Case """"
+                If charPrev = """" AndAlso charNext = """" Then
+                    txtScript.DeleteRange(caretPos, 1)
+                    txtScript.GotoPosition(caretPos)
+                    Exit Sub
+                End If
+                If isCharOrString Then
+                    txtScript.InsertText(caretPos, """")
+                End If
+            Case "'"
+                If charPrev = "'" AndAlso charNext = "'" Then
+                    txtScript.DeleteRange(caretPos, 1)
+                    txtScript.GotoPosition(caretPos)
+                End If
+                If isCharOrString Then
+                    txtScript.InsertText(caretPos, "'")
+                End If
+        End Select
+    End Sub
+```
+```
+    Private Sub txtScript_CharAdded(sender As Object, e As CharAddedEventArgs) Handles txtScript.CharAdded
+        InsertMatchedChars(ChrW(e.Char))
+    End Sub
+```
